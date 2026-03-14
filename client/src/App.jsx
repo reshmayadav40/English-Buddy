@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 
 const topics_list = ['Verbs', 'Nouns', 'Pronouns', 'Tenses', 'Adjectives', 'Adverbs', 'Prepositions', 'Articles'];
 

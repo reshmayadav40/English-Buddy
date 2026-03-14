@@ -10,6 +10,8 @@ const port = process.env.PORT || 5000;
 
 console.log('API Key present:', !!process.env.GEMINI_API_KEY);
 
+app.get('/health', (req, res) => res.json({ status: 'ok' }));
+
 app.use(cors());
 app.use(express.json());
 
